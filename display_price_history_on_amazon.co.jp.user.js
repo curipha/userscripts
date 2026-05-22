@@ -7,7 +7,7 @@
 // @match          https://www.amazon.co.jp/*/dp/*
 // @exclude        https://www.amazon.co.jp/ap/*
 // @exclude        https://www.amazon.co.jp/hz/*
-// @version        0.2.0
+// @version        0.2.1
 // @grant          none
 // @noframes
 // ==/UserScript==
