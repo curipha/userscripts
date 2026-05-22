@@ -19,7 +19,7 @@ export default defineConfig([{
   languageOptions: {
     globals: {
       ...globals.browser,
-      ...globals.greasemonkey,
+      // ...globals.greasemonkey,
     },
     sourceType: "script",
   },
