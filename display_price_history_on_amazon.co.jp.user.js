@@ -20,7 +20,8 @@
 
   const get_asin = function() {
     const asinform = document.getElementById('ASIN'); // or location.pathname.match(/\b[0-9A-Z]{10}\b/)
-    return asinform ? asinform.value : null;
+    if (!asinform) return null;
+    return /^[0-9A-Z]{10}$/.test(asinform.value) ? asinform.value : null;
   };
 
   const insert_graph = function() {
@@ -34,12 +35,12 @@
         history.className = 'a-section a-spacing-small';
 
         const anchor = document.createElement('a');
-        anchor.href = `https://keepa.com/#!product/5-${asin}`;
+        anchor.href = `https://keepa.com/#!product/5-${encodeURIComponent(asin)}`;
         anchor.rel = 'noreferrer';
         anchor.referrerPolicy = 'no-referrer';
 
         const image = document.createElement('img');
-        image.src = `https://graph.keepa.com/pricehistory.png?domain=co.jp&asin=${asin}`;
+        image.src = `https://graph.keepa.com/pricehistory.png?domain=co.jp&asin=${encodeURIComponent(asin)}`;
         image.alt = 'Price history';
         image.referrerPolicy = 'no-referrer';
 
