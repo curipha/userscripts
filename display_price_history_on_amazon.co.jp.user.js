@@ -7,7 +7,6 @@
 // @match          https://www.amazon.co.jp/*/dp/*
 // @exclude        https://www.amazon.co.jp/ap/*
 // @exclude        https://www.amazon.co.jp/hz/*
-// @exclude        https://www.amazon.co.jp/clouddrive*
 // @version        0.2.0
 // @grant          none
 // @noframes
