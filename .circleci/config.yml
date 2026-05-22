@@ -10,7 +10,7 @@ jobs:
           key: eslint-alpine
       - run:
           name: Install ESLint
-          command: npm install eslint
+          command: npm install eslint globals @eslint/js @eslint/eslintrc
       - save_cache:
           paths:
             - ./node_modules
