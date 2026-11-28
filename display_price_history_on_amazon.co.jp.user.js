@@ -42,6 +42,7 @@
         image.src = `https://graph.keepa.com/pricehistory.png?domain=co.jp&asin=${encodeURIComponent(asin)}`;
         image.alt = 'Price history';
         image.referrerPolicy = 'no-referrer';
+        image.crossOrigin = 'anonymous';
 
         anchor.appendChild(image);
         history.appendChild(anchor);
